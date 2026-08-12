@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>robot_arm_gazebo</name>
+  <version>0.1.0</version>
+  <description>Gazebo world and spawning for the robot arm.</description>
+  <maintainer email="nhatnguyenxuan2k5@gmail.com">nhat838</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>gazebo_ros2_control</exec_depend>
+  <exec_depend>robot_arm_description</exec_depend>
+  <exec_depend>robot_arm_control</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>controller_manager</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>
